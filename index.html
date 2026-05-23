@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <header>
+        <h1>Estructura Basica HTML</h1>
+        <p>Uso de las etiquetas principales</p>
+        <hr>
+        <nav>
+            <a href="Formatos">Formatos texto</a>
+            <!--Seccion-->
+            <a href="Lista">Lista</a>
+            <a href="Imagenes">Imagenes</a>
+            <a href="Tablas">Tablas</a>
+            <a href="Formularios">Formularios</a>
+            <a href="Multimedia">Multimedia</a>
+        </nav>
+    </header>
+    <hr <!--Etiqueta para mostrar una linea -->
+
+    <main>
+
+        <section id="Formato">
+            <h2>1. Formatos</h2>
+            <p>Este texto esta en <b>Negrita</p></b>
+                <p>Este texto esta en <i> Cursiva</i></p>
+                <p>Este texto esta en <u> Subrayada</u></p>
+                <p>Este texto esta <mark> resaltado</mark></p>
+                <p>Este testo esta <del>tachado</del></p>
+                <p>Formula de Agua: H<sub>2</sub>0</p>
+                <p>Potencia de 10<sup>2</sup>=100</p>
+                <hr>
+        </section>
+
+        <section id="Listas">
+            <h2>2. Listas</h2>
+
+            <p><b>Listas ordenadas</b></p>
+            <ol type="i">
+                <li>Carne</li>
+                <li>Refresco</li>
+                <li>Pan</li>
+                <li>Leche</li>
+                <li>Yogurt</li>
+                <li>Verduras</li>
+            </ol>
+            <p><b>Lista desordenada</b></p>
+            <ul type="i">
+                <li>Gatos</li>
+                <li>Tigres</li>
+                <li>Leones</li>
+            </ul>
+        </section>
+        <hr>
+
+        <section id="Imagenes">
+            <h2>3. Imagenes</h2>
+            <img src="cat.jpeg" width="500">
+        </section>
+        <hr>
+
+        <section id="tablas">
+            <h2>4. Tablas</h2>
+            <table border="1">
+
+                <tr>
+                    <td>Celda1</td>
+                    <td>Celda2</td>
+                </tr>
+                <tr>
+                    <td>Celda3</td>
+                    <td>Celda4</td>
+                </tr>
+                <tr>
+                    <td>Celda5</td>
+                    <td>Celda6</td>
+                </tr>
+            </table>
+
+            <table border="2">
+                <br>
+                <tr>
+                    <td>Celda1</td>
+                    <td>Celda2</td>
+                    <td>Celda3</td>
+                </tr>
+                <tr>
+                    <td>Celda4</td>
+                    <td>Celda5</td>
+                    <td>Celda6</td>
+                </tr>
+            </table>
+
+            <table border="3">
+                <br>
+                <tr>
+                    <td>Celda1</td>
+                    <td>Celda2</td>
+                    <td>Celda3</td>
+                    <td>Celda4</td>
+                    <td>Celda5</td>
+                </tr>
+                <tr>
+                    <td>Celda6</td>
+                    <td>Celda7</td>
+                    <td>Celda8</td>
+                    <td>Celda9</td>
+                    <td>Celda10</td>
+                </tr>
+                <tr>
+                    <td>Celda11</td>
+                    <td>Celda12</td>
+                    <td>Celda13</td>
+                    <td>Celda14</td>
+                    <td>Celda15</td>
+                </tr>
+            </table>
+            <p><b>4.1 Celdas combinadas</b></p>
+            <p><b>COLSPAN</b></p>
+            <table border="1">
+                <tr>
+                    <td colspan="3">COMBINADAS</td>
+                </tr>
+                <tr>
+                    <td>1</td>
+                    <td>2</td>
+                    <td>3</td>
+                </tr>
+                <tr>
+                    <td>1</td>
+                    <td>2</td>
+                    <td>3</td>
+                </tr>
+            </table>
+            < <p><b>ROWSPAN</b></p>
+                <table border="1">
+                    <tr>
+                        <td rowspan="3">COMBINADAS</td>
+                        <td>2</td>
+                        <td>3</td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>6</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>3</td>
+                    </tr>
+                </table>
+                <hr>
+
+                <section id="formularios">
+                    <h2>5. Formularios</h2>
+                    <form>
+                        <p>
+                            <label for="nombre">Nombre</label>
+                            <input type="text" placeholder="escribir tu nombre">
+                        </p>
+                        <p>
+                            <label for="email">Correo Electronico</label>
+                            <input type="email" </p>
+                            <p>
+                                <label for="password">Crear Contraseña</label>
+                                <input type="password" placeholder="">
+                            </p>
+                            <p>
+                                <label for="password">Repetir Contraseña</label>
+                                <input type="password" placeholder="">
+                            </p>
+
+                            <p>
+                                <label for="genero">Genero</label>
+                                <input type="radio" name="gen" value="m"><label for="masculino">Masculino</label>
+                                <input type="radio" name="gen" value="f"><label for="femenino">Femenino</label>
+                            </p>
+
+                            <p>
+                                <label for="checkbox">Seleccione sus metas para el aprendisaje de idiomas</label><br>
+                                <input type="checkbox"><label for="negocios">Ingles para Negocios</label><br>
+                                <input type="checkbox"><label for="trabajo">Ingles para Trabajo</label><br>
+                                <input type="checkbox"><label for="estudio">Ingles para Estudio</label><br>
+                                <input type="checkbox"><label for="hobby">Ingles como hobby</label>
+                            </p>
+                            <p>
+                                <label for="pais">Seleccione su pais</label><br>
+                                <select>
+                                     <option>Bolivia</option>
+                                     <option>Colombia</option>
+                                     <option>Chile</option>
+                                      <option>Argentina</option>
+                                </select>
+                            </p>
+                            <p>
+                                <label for="mensaje">Introduzca un comentario</label><br>
+                                <textarea rows="6" cols="30"></textarea>
+                            </p>
+
+                            <p>
+                                <button type="submit">Enviar</button>
+                            </p>
+
+                    </form>
+                    <hr>
+                    <section id="multimedia">
+                        <h2>6. Multimedia</h2>
+                        <p><b>6.1 Video</b></p>
+                        <video width="320px" height="240px" controls>
+                      <source src="video.mp4"type="video/mp4">
+                    </video>
+                        <p><b>6.2 Musica</b></p>
+                        <audio controls>
+            <source src="audio.mp3"audio/mpeg">
+         </audio>
+                    </section>
+
+    </main>
+</body>
+
+</html>
